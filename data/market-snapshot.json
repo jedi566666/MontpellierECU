@@ -1,0 +1,198 @@
+{
+  "chain_id": 8453,
+  "token": "0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+  "sources": {
+    "Blockscout": {
+      "url": "https://base.blockscout.com/api/v2/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 403
+    },
+    "holders": {
+      "url": "https://base.blockscout.com/api/v2/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/holders",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 403
+    },
+    "contract": {
+      "url": "https://base.blockscout.com/api/v2/smart-contracts/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 403
+    },
+    "DexScreener": {
+      "url": "https://api.dexscreener.com/token-pairs/v1/base/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 200
+    },
+    "DexPaprika": {
+      "url": "https://api.dexpaprika.com/networks/base/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/pools",
+      "checked": "2026-12-11T00:26:27.155284+00:00",
+      "http": 410
+    },
+    "GeckoTerminal": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/pools",
+      "checked": "2026-12-11T00:26:27.155329+00:00",
+      "http": 200
+    },
+    "BaseScan": {
+      "url": "https://basescan.org/token/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.156162+00:00",
+      "http": 403
+    },
+    "OKX": {
+      "url": "https://web3.okx.com/token/base/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.156162+00:00",
+      "http": 200
+    },
+    "Uniswap": {
+      "url": "https://app.uniswap.org/explore/tokens/base/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.157077+00:00",
+      "http": 200
+    },
+    "Blockscout alternate": {
+      "url": "https://base.blockscout.com/api/v2/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B?",
+      "checked": "2026-12-11T00:27:35.496589+00:00",
+      "http": 403
+    },
+    "Routescan": {
+      "url": "https://api.routescan.io/v2/network/mainnet/evm/8453/erc20/0x50626097a780881d3dFf1Ff97579e6dAF965366B/holders",
+      "checked": "2026-12-11T00:27:35.786881+00:00",
+      "http": 400
+    },
+    "Gecko trades": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/pools/0xe22aeb77d97053e3a281a2ff9f5d78365ba2a8df575cc449ea32b757363d534b/trades",
+      "checked": "2026-12-11T00:27:35.762482+00:00",
+      "http": 200
+    },
+    "BaseScan holders": {
+      "url": "https://basescan.org/token/generic-tokenholders2?a=0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:27:35.480965+00:00",
+      "http": 403
+    },
+    "Gecko page 2": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/pools?page=2",
+      "checked": "2026-12-11T00:27:36.781282+00:00",
+      "http": 200
+    },
+    "DexPaprika search": {
+      "url": "https://api.dexpaprika.com/networks/base/pools/search?token_address=0x50626097a780881d3dff1ff97579e6daf965366b&limit=100",
+      "checked": "2026-12-11T00:28:26.083141+00:00",
+      "http": 200
+    },
+    "Gecko VVV trades": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/pools/0x840c6fb5b6eb9ec37f973dcbc61c82d88f9214e050b9b9f2a5560c3ca0f5d19a/trades",
+      "checked": "2026-12-11T00:28:26.547842+00:00",
+      "http": 200
+    }
+  },
+  "base_rpc": {
+    "url": "https://mainnet.base.org",
+    "checked": "2026-12-11T00:28:40.902164+00:00",
+    "block": 68792743,
+    "totalSupply_raw": "21000000000000000000000000",
+    "decimals": 18,
+    "creator_balance_raw": "10004117394893511378396701"
+  },
+  "creator_address": "0x320f6c7aad64f6daf91a853aaa5ceae6fa740626",
+  "okx_reported": {
+    "source": "OKX",
+    "holders": 53,
+    "top10HoldAmountPercentage": "99.568",
+    "circulatingSupply": "21000000.0"
+  },
+  "independently_verified_circulation": null,
+  "auction_history": null,
+  "indexed_pools": 26,
+  "active_pools_24h": 4,
+  "valued_pools": 25,
+  "reported_liquidity_subtotal_usd": "56.93387443916224030667334114",
+  "volume_usd_24h": "7.0122260959",
+  "pool_swaps_24h": 17,
+  "receipts": {
+    "0x736704b08a515616578c5364985cdcfd337cf11c40abae9dab6f7dec0e165ef9": {
+      "from": "0x36af22df5fd3cc170a80fbd7d4f33ecfb74b211d",
+      "status": "0x1",
+      "blockNumber": "0x419a2b7",
+      "blockHash": "0x10b3bdbc310f8226caf61989790c361df5440f008103123829c2325dc50b90e7"
+    },
+    "0x7b36891eceab6b566e57540cd41653deb884cb8ed68f1c142ebff0c71f831d96": {
+      "from": "0x320f6c7aad64f6daf91a853aaa5ceae6fa740626",
+      "status": "0x1",
+      "blockNumber": "0x4193d05",
+      "blockHash": "0x3aa02dc5aac0fa6eafb90de1238ff0cbdfcb4a162f40f6ffc2fcc526156665cc"
+    },
+    "0x62f4e4e803b52989472dfa78b4a1181863e407b2508b71846a56ff2332c63685": {
+      "from": "0x36af22df5fd3cc170a80fbd7d4f33ecfb74b211d",
+      "status": "0x1",
+      "blockNumber": "0x41937bc",
+      "blockHash": "0xe569fe4182e710ce54cf05a827657127419067cfb6dc777eeb05837589fa1773"
+    },
+    "0x146a26fcc32bdde81c6712446f512e8beb93d5b44b78415c64d3f4ddbd8979ff": {
+      "from": "0x36af22df5fd3cc170a80fbd7d4f33ecfb74b211d",
+      "status": "0x1",
+      "blockNumber": "0x418f9f4",
+      "blockHash": "0x5ccf8dce766a5be465164cb6821e5001e2b270516cf73af7abac3ea3d7befd1a"
+    }
+  },
+  "swap_samples": [
+    {
+      "source": "Gecko trades",
+      "kind": "sell",
+      "tx_hash": "0x736704b08a515616578c5364985cdcfd337cf11c40abae9dab6f7dec0e165ef9",
+      "from_token_address": "0x50626097a780881d3dff1ff97579e6daf965366b",
+      "to_token_address": "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2",
+      "from_token_amount": "175.870636915185",
+      "to_token_amount": "0.087761",
+      "block_timestamp": "2026-12-11T00:15:59Z"
+    },
+    {
+      "source": "Gecko trades",
+      "kind": "sell",
+      "tx_hash": "0x7b36891eceab6b566e57540cd41653deb884cb8ed68f1c142ebff0c71f831d96",
+      "from_token_address": "0x50626097a780881d3dff1ff97579e6daf965366b",
+      "to_token_address": "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2",
+      "from_token_amount": "5666.982",
+      "to_token_amount": "2.829025",
+      "block_timestamp": "2026-12-10T22:49:12Z"
+    },
+    {
+      "source": "Gecko trades",
+      "kind": "sell",
+      "tx_hash": "0x62f4e4e803b52989472dfa78b4a1181863e407b2508b71846a56ff2332c63685",
+      "from_token_address": "0x50626097a780881d3dff1ff97579e6daf965366b",
+      "to_token_address": "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2",
+      "from_token_amount": "466.57402376087",
+      "to_token_amount": "0.233017",
+      "block_timestamp": "2026-12-10T22:44:42Z"
+    },
+    {
+      "source": "Gecko VVV trades",
+      "kind": "buy",
+      "tx_hash": "0x736704b08a515616578c5364985cdcfd337cf11c40abae9dab6f7dec0e165ef9",
+      "from_token_address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+      "to_token_address": "0x50626097a780881d3dff1ff97579e6daf965366b",
+      "from_token_amount": "0.00371323973783985",
+      "to_token_amount": "175.870636915185",
+      "block_timestamp": "2026-12-11T00:15:59Z"
+    },
+    {
+      "source": "Gecko VVV trades",
+      "kind": "buy",
+      "tx_hash": "0x62f4e4e803b52989472dfa78b4a1181863e407b2508b71846a56ff2332c63685",
+      "from_token_address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+      "to_token_address": "0x50626097a780881d3dff1ff97579e6daf965366b",
+      "from_token_amount": "0.00974607311415113",
+      "to_token_amount": "466.57402376087",
+      "block_timestamp": "2026-12-10T22:44:42Z"
+    },
+    {
+      "source": "Gecko VVV trades",
+      "kind": "buy",
+      "tx_hash": "0x146a26fcc32bdde81c6712446f512e8beb93d5b44b78415c64d3f4ddbd8979ff",
+      "from_token_address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+      "to_token_address": "0x50626097a780881d3dff1ff97579e6daf965366b",
+      "from_token_amount": "0.0257869227281849",
+      "to_token_amount": "1270.3240072923",
+      "block_timestamp": "2026-12-10T21:51:58Z"
+    }
+  ],
+  "active_pools_any_source_24h": 6
+}
