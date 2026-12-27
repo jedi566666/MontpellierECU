@@ -17,3 +17,11 @@
 - Added acknowledgements for OpenAI/ChatGPT, open-source contributors, GitHub, Netlify and Base
 - Clarified that acknowledgements do not imply partnership or endorsement
 - Added issue templates and repository maintenance guidance
+
+## 2026-12-11
+
+**FR** Ajout des sources de marché datées et des limites de vérification.
+
+**EN** Added dated market sources and verification limits.
+
+**OC** Apondon de las fonts de mercat datadas e dels limits de verificació.

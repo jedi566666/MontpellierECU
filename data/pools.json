@@ -1,0 +1,629 @@
+{
+  "chain_id": 8453,
+  "token": "0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+  "sources": {
+    "Blockscout": {
+      "url": "https://base.blockscout.com/api/v2/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 403
+    },
+    "holders": {
+      "url": "https://base.blockscout.com/api/v2/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/holders",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 403
+    },
+    "contract": {
+      "url": "https://base.blockscout.com/api/v2/smart-contracts/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 403
+    },
+    "DexScreener": {
+      "url": "https://api.dexscreener.com/token-pairs/v1/base/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.147189+00:00",
+      "http": 200
+    },
+    "DexPaprika": {
+      "url": "https://api.dexpaprika.com/networks/base/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/pools",
+      "checked": "2026-12-11T00:26:27.155284+00:00",
+      "http": 410
+    },
+    "GeckoTerminal": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/pools",
+      "checked": "2026-12-11T00:26:27.155329+00:00",
+      "http": 200
+    },
+    "BaseScan": {
+      "url": "https://basescan.org/token/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.156162+00:00",
+      "http": 403
+    },
+    "OKX": {
+      "url": "https://web3.okx.com/token/base/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.156162+00:00",
+      "http": 200
+    },
+    "Uniswap": {
+      "url": "https://app.uniswap.org/explore/tokens/base/0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:26:27.157077+00:00",
+      "http": 200
+    },
+    "Blockscout alternate": {
+      "url": "https://base.blockscout.com/api/v2/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B?",
+      "checked": "2026-12-11T00:27:35.496589+00:00",
+      "http": 403
+    },
+    "Routescan": {
+      "url": "https://api.routescan.io/v2/network/mainnet/evm/8453/erc20/0x50626097a780881d3dFf1Ff97579e6dAF965366B/holders",
+      "checked": "2026-12-11T00:27:35.786881+00:00",
+      "http": 400
+    },
+    "Gecko trades": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/pools/0xe22aeb77d97053e3a281a2ff9f5d78365ba2a8df575cc449ea32b757363d534b/trades",
+      "checked": "2026-12-11T00:27:35.762482+00:00",
+      "http": 200
+    },
+    "BaseScan holders": {
+      "url": "https://basescan.org/token/generic-tokenholders2?a=0x50626097a780881d3dFf1Ff97579e6dAF965366B",
+      "checked": "2026-12-11T00:27:35.480965+00:00",
+      "http": 403
+    },
+    "Gecko page 2": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/tokens/0x50626097a780881d3dFf1Ff97579e6dAF965366B/pools?page=2",
+      "checked": "2026-12-11T00:27:36.781282+00:00",
+      "http": 200
+    },
+    "DexPaprika search": {
+      "url": "https://api.dexpaprika.com/networks/base/pools/search?token_address=0x50626097a780881d3dff1ff97579e6daf965366b&limit=100",
+      "checked": "2026-12-11T00:28:26.083141+00:00",
+      "http": 200
+    },
+    "Gecko VVV trades": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/base/pools/0x840c6fb5b6eb9ec37f973dcbc61c82d88f9214e050b9b9f2a5560c3ca0f5d19a/trades",
+      "checked": "2026-12-11T00:28:26.547842+00:00",
+      "http": 200
+    }
+  },
+  "pools": [
+    {
+      "id": "0xe22aeb77d97053e3a281a2ff9f5d78365ba2a8df575cc449ea32b757363d534b",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / USDT 0.038%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "8.6983",
+          "volume_usd_24h": "5.4545935396",
+          "swaps_24h": 8,
+          "mtp_price_usd": "0.0004994815093"
+        },
+        {
+          "source": "DexScreener",
+          "pair": "MTP / USDT",
+          "dex": "uniswap",
+          "liquidity_usd": 3.52,
+          "volume_usd_24h": 5.37,
+          "swaps_24h": 8,
+          "mtp_price_usd": "0.0002016"
+        },
+        {
+          "source": "DexPaprika search",
+          "pair": "0x50626097a780881d3dff1ff97579e6daf965366b / 0xfde4c96c8593536e31f229ea8f37b2ada2699bb2",
+          "dex": "Uniswap V4",
+          "liquidity_usd": 1.2978046276573038e-05,
+          "volume_usd_24h": 2.7258019450041937,
+          "swaps_24h": 8,
+          "mtp_price_usd": null
+        }
+      ],
+      "liquidity_usd": "8.6983",
+      "volume_usd_24h": "5.4545935396",
+      "swaps_24h": 8
+    },
+    {
+      "id": "0x840c6fb5b6eb9ec37f973dcbc61c82d88f9214e050b9b9f2a5560c3ca0f5d19a",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / VVV 0.9%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "16.9617",
+          "volume_usd_24h": "1.2587724204",
+          "swaps_24h": 6,
+          "mtp_price_usd": "0.0004956789423"
+        },
+        {
+          "source": "DexScreener",
+          "pair": "MTP / VVV",
+          "dex": "uniswap",
+          "liquidity_usd": 16.87,
+          "volume_usd_24h": 1.26,
+          "swaps_24h": 6,
+          "mtp_price_usd": "0.0004857"
+        },
+        {
+          "source": "DexPaprika search",
+          "pair": "0x50626097a780881d3dff1ff97579e6daf965366b / 0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+          "dex": "Uniswap V4",
+          "liquidity_usd": 9.905365699774942,
+          "volume_usd_24h": 0.6332474117060247,
+          "swaps_24h": 6,
+          "mtp_price_usd": null
+        }
+      ],
+      "liquidity_usd": "16.9617",
+      "volume_usd_24h": "1.2587724204",
+      "swaps_24h": 6
+    },
+    {
+      "id": "0xbfbfcd00a8f3723cb0fefeacf41ae30712a63417",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / INTCc 1%",
+          "dex": "sushiswap-v3-base",
+          "liquidity_usd": "13.9022",
+          "volume_usd_24h": "0.2988601359",
+          "swaps_24h": 2,
+          "mtp_price_usd": "0.0004666213308"
+        },
+        {
+          "source": "DexScreener",
+          "pair": "MTP / INTCc",
+          "dex": "sushiswap",
+          "liquidity_usd": 14.45,
+          "volume_usd_24h": 0.3,
+          "swaps_24h": 2,
+          "mtp_price_usd": "0.0004926"
+        },
+        {
+          "source": "DexPaprika search",
+          "pair": "0x50626097a780881d3dff1ff97579e6daf965366b / 0xb2000000000000000000004aff16039ba04bdfbc",
+          "dex": "SushiSwap V3",
+          "liquidity_usd": 7.237075839916866,
+          "volume_usd_24h": 0.15277758078224107,
+          "swaps_24h": 2,
+          "mtp_price_usd": null
+        }
+      ],
+      "liquidity_usd": "13.9022",
+      "volume_usd_24h": "0.2988601359",
+      "swaps_24h": 2
+    },
+    {
+      "id": "0x32023f28aaa220b5ee4fdfef2329621591376a7e",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / USDC",
+          "dex": "aerodrome-base",
+          "liquidity_usd": "4.7071",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.02632575184"
+        }
+      ],
+      "liquidity_usd": "4.7071",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xceaad602c4716dc1b414cc6eb1cb28395cc105819db2412fef197d334ea156d5",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / ETH 1%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "1.6711",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.001063837469"
+        }
+      ],
+      "liquidity_usd": "1.6711",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x13817d086915d22d547195ce8e0899a24ec54cea",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / NVDAc 1%",
+          "dex": "sushiswap-v3-base",
+          "liquidity_usd": "1.0540524144",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.000485420494"
+        },
+        {
+          "source": "DexScreener",
+          "pair": "MTP / NVDAc",
+          "dex": "sushiswap",
+          "liquidity_usd": 0.85,
+          "volume_usd_24h": null,
+          "swaps_24h": 1,
+          "mtp_price_usd": "0.0004861"
+        },
+        {
+          "source": "DexPaprika search",
+          "pair": "0x50626097a780881d3dff1ff97579e6daf965366b / 0xb20000000000000000000078ee7ce2fe4908108c",
+          "dex": "SushiSwap V3",
+          "liquidity_usd": 0.4247929892426669,
+          "volume_usd_24h": 0.0031889622073986456,
+          "swaps_24h": 1,
+          "mtp_price_usd": null
+        }
+      ],
+      "liquidity_usd": "1.0540524144",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x6be98374010437b9f2a33c1e4cacdf251e3dfaf6",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / EURC",
+          "dex": "aerodrome-slipstream-3",
+          "liquidity_usd": "1.42",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.4665542291"
+        }
+      ],
+      "liquidity_usd": "1.42",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x39b3eac150057cbcaa8d7ac32ee9bb0f6bd23f3b",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / VIRTUAL 1%",
+          "dex": "sushiswap-v3-base",
+          "liquidity_usd": "0.0830696057",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.00333097608"
+        }
+      ],
+      "liquidity_usd": "0.0830696057",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xeb1b7ecc863fc4fb27555367e203c242e5c33ad4",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / EURC 1%",
+          "dex": "uniswap-v3-base",
+          "liquidity_usd": "0.003250240199",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.000002385068617"
+        }
+      ],
+      "liquidity_usd": "0.003250240199",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xbfdb1d822ac316669d65a417edeed7ead24017b5",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / WETH",
+          "dex": "quickswap-v2-base",
+          "liquidity_usd": "0.003030179499",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "1.560235326"
+        }
+      ],
+      "liquidity_usd": "0.003030179499",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x40ea7063aa0b439f68d2eb2127ca6fa5ce73291a",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / USDT 0.01%",
+          "dex": "sushiswap-v3-base",
+          "liquidity_usd": "0.0002615502269",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.000487213032"
+        }
+      ],
+      "liquidity_usd": "0.0002615502269",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xa60bfe0ea5059b6e41b89e43043ff9e1db99d0c6",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / USDT 0.05%",
+          "dex": "uniswap-v3-base",
+          "liquidity_usd": "0.00001295744268",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.07324616612"
+        }
+      ],
+      "liquidity_usd": "0.00001295744268",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x8fcc9067a44ef4214fe03307f9bd0f1a6eb9bb98",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / USDC 1%",
+          "dex": "sushiswap-v3-base",
+          "liquidity_usd": "0.000010964765",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.00000005386494087"
+        }
+      ],
+      "liquidity_usd": "0.000010964765",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xb6d45e6907577f2448c3c23b9e1cd613ed7e2267",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / EURC 1%",
+          "dex": "sushiswap-v3-base",
+          "liquidity_usd": "0.000006733533132",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.0003196723215"
+        },
+        {
+          "source": "DexScreener",
+          "pair": "MTP / EURC",
+          "dex": "sushiswap",
+          "liquidity_usd": 21.48,
+          "volume_usd_24h": 0.76,
+          "swaps_24h": 6,
+          "mtp_price_usd": "0.0004790"
+        },
+        {
+          "source": "DexPaprika search",
+          "pair": "0x50626097a780881d3dff1ff97579e6daf965366b / 0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "dex": "SushiSwap V3",
+          "liquidity_usd": 10.747980206347625,
+          "volume_usd_24h": 0.38336527897933176,
+          "swaps_24h": 6,
+          "mtp_price_usd": null
+        }
+      ],
+      "liquidity_usd": "0.000006733533132",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x5063c8ccabeffa15866211fcd2ec89d87f011826",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / WETH 0.05%",
+          "dex": "uniswap-v3-base",
+          "liquidity_usd": "0.00000000000004126949281",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.01016705902"
+        }
+      ],
+      "liquidity_usd": "0.00000000000004126949281",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xcb27749493eaccab9991ac7bfbfbf4ccb8b668b7",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / AERO",
+          "dex": "aerodrome-base",
+          "liquidity_usd": "0.00000000000000003718053114",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.0004299433572"
+        }
+      ],
+      "liquidity_usd": "0.00000000000000003718053114",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xcf39c44343b375bcbc6fb164f0995880b9e6893cd31cff0baa4679de1a4d3ad2",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / USDC 0.01%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "0.0",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.002805267763"
+        }
+      ],
+      "liquidity_usd": "0.0",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x0123b71c1a49e6155f88253f0c43200a8b427987170685fe1fe03c14ba2cb0f4",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / ETH 0.9%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "0.0",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "2067.0094281824"
+        }
+      ],
+      "liquidity_usd": "0.0",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x8ca5c5355108a29782b83cbe7c6708c55d21f6a492887f872c51188448d6c4c0",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / EURC 0.01%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "0.00330060994025382",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.2701162054"
+        }
+      ],
+      "liquidity_usd": "0.00330060994025382",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x6833789c4bb27bba0e181be5292eaedea68302b21c187cbdfe1b0e4a8e05fd46",
+      "observations": [
+        {
+          "source": "GeckoTerminal",
+          "pair": "MTP / cbBTC 0.05%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": null,
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.004702145904"
+        }
+      ],
+      "liquidity_usd": null,
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x9821fd7d025f32f27d4be65a1e7bd60454fe95dc3612c139446d726370899643",
+      "observations": [
+        {
+          "source": "Gecko page 2",
+          "pair": "MTP / EURC 0.05%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "0.0",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.005784199943"
+        }
+      ],
+      "liquidity_usd": "0.0",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x12bbb8f581eadddf27a853c2d6783ed915eca2c6d21f75c29fdb9362e7eeca7c",
+      "observations": [
+        {
+          "source": "Gecko page 2",
+          "pair": "MTP / cbBTC 0.01%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "0.0506420621613302",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.1047582431"
+        }
+      ],
+      "liquidity_usd": "0.0506420621613302",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0xfd1c476d2082f5c55824694d2dcf2e27ff1fb7eb7d1c4a8121620562014b77e0",
+      "observations": [
+        {
+          "source": "Gecko page 2",
+          "pair": "MTP / USDT 0.01%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "0.00119192734548658",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.226912233"
+        }
+      ],
+      "liquidity_usd": "0.00119192734548658",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x917f68716fca2e2109127381a56c7f6b03fbdda0bbfb6292b41ffab5b273becc",
+      "observations": [
+        {
+          "source": "Gecko page 2",
+          "pair": "MTP / USDC 0.008%",
+          "dex": "uniswap-v4-base",
+          "liquidity_usd": "0.0",
+          "volume_usd_24h": "0.0",
+          "swaps_24h": 0,
+          "mtp_price_usd": "0.001338899568"
+        }
+      ],
+      "liquidity_usd": "0.0",
+      "volume_usd_24h": "0.0",
+      "swaps_24h": 0
+    },
+    {
+      "id": "0x72ec1977fdf675258d333c3ab9fdd7ffc7ea15a65ca46a764cceb5b0d83c450a",
+      "observations": [
+        {
+          "source": "DexScreener",
+          "pair": "MTP / MOR",
+          "dex": "uniswap",
+          "liquidity_usd": null,
+          "volume_usd_24h": null,
+          "swaps_24h": 1,
+          "mtp_price_usd": null
+        },
+        {
+          "source": "DexPaprika search",
+          "pair": "0x50626097a780881d3dff1ff97579e6daf965366b / 0x7431ada8a591c955a994a21710752ef9b882b8e3",
+          "dex": "Uniswap V4",
+          "liquidity_usd": 5.849753765346344,
+          "volume_usd_24h": 0,
+          "swaps_24h": 0,
+          "mtp_price_usd": null
+        }
+      ],
+      "liquidity_usd": 5.849753765346344,
+      "volume_usd_24h": 0,
+      "swaps_24h": 1
+    },
+    {
+      "id": "0x9d226885ca593ee8a8f8663cad6b81432ea8d01678da4043f19981bdde12c805",
+      "observations": [
+        {
+          "source": "DexPaprika search",
+          "pair": "0x50626097a780881d3dff1ff97579e6daf965366b / 0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "dex": "Uniswap V4",
+          "liquidity_usd": 2.5248914286030724,
+          "volume_usd_24h": 0,
+          "swaps_24h": 0,
+          "mtp_price_usd": null
+        }
+      ],
+      "liquidity_usd": 2.5248914286030724,
+      "volume_usd_24h": 0,
+      "swaps_24h": 0
+    }
+  ]
+}
